@@ -32,7 +32,7 @@
 |-------------|----------------|----------------|
 | **Netflix Clone** | A front-end clone of Netflix with dynamic UI | HTML, CSS, JS |
 | **Fake News Detector** | Detects whether a news article is fake using ML | Python, Scikit-learn, Flask |
-| **PumpAI** | AI chatbot for gym and fitness guidance | Flask, React, OpenAI API |
+| **FitTrack** | AI chatbot for gym and fitness guidance | Flask, React, OpenAI API |
 | **Movie Recommendation System** | Suggests movies based on user preferences | Python, ML |
 
 ---
